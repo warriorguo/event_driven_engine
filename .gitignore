@@ -1,0 +1,61 @@
+# Backend
+backend/event-engine
+backend/*.exe
+backend/*.dll
+backend/*.so
+backend/*.dylib
+*.test
+*.out
+vendor/
+.env
+.env.local
+*.env
+
+# Go
+go.work
+go.work.sum
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+docker/postgres_data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Coverage
+coverage/
+*.cover
+*.coverage
